@@ -2,6 +2,8 @@
 
 ![IRPF Skill Banner](irpf_skill_banner.png)
 
+![Como a Skill IRPF 2026 analisa informes e guia o preenchimento localmente](docs/img/workflow.gif)
+
 Este repositório é uma **Skill Universal para IAs de Programação** (Claude Code, Gemini CLI, Codex, OpenCode e Cursor) projetada para auxiliar no preenchimento e esclarecimento de dúvidas da Declaração de Ajuste Anual do **Imposto de Renda Pessoa Física (IRPF) 2026** (Ano-calendário 2025).
 
 Ele contém guias de referência ultra-detalhados sobre as regras fiscais brasileiras vigentes, alíquotas atualizadas, jurisprudências recentes (como o Tema STJ 1.226 sobre Stock Options) e mapas de preenchimento para as interfaces Web (Meu Imposto de Renda) e Desktop (PGD).
